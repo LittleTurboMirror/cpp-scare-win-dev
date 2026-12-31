@@ -33,5 +33,8 @@ int WINAPI WinMain(
    wcex.lpszClassName  = szWindowClass;
    wcex.hIconSm        = LoadIcon(wcex.hInstance, IDI_APPLICATION);
 
-   if (!RegisterClassExA(
+   if (!RegisterClassExA(&wcex)) {
+      std::cerr << "RegisterClassExA failure\n";
+      return 1;
+   }
 }
