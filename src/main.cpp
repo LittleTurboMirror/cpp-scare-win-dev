@@ -1,4 +1,5 @@
 #include <Windows.h>
+#include <iostream>
 
 
 static char szWindowClass[] = "CppJumpscareWindow";
