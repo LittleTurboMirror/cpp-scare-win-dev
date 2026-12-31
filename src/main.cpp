@@ -1,9 +1,9 @@
 #include <Windows.h>
 
 
-static TCHAR szWindowClass[] = _T("CppJumpscareWindow");
+static char szWindowClass[] = "CppJumpscareWindow";
 
-static TCHAR szTitle[] = _T("window"); // We don't want to be informative on what the window does
+static char szTitle[] = "window"; // We don't want to be informative on what the window does
 
 HINSTANCE hInst;
 
