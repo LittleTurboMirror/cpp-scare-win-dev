@@ -38,4 +38,6 @@ int WINAPI WinMain(
       std::cerr << "RegisterClassExA failure\n";
       return 1;
    }
+
+   hInst = hInstance;
 }
