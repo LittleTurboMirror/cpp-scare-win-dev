@@ -17,9 +17,10 @@ static char szTitle[] = "window"; // We don't want to be informative on what the
 
 HINSTANCE hInst;
 
-LRESULT CALLBACK WndProc(HWND, UINT, WPARAM, LPARAM);
+void setup(FoundMonitorInfo& info) {
+}
 
-BOOL
+LRESULT CALLBACK WndProc(HWND, UINT, WPARAM, LPARAM);
 
 int WINAPI WinMain(
    _In_ HINSTANCE hInstance,
