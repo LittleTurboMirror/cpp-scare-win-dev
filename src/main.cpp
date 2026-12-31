@@ -8,7 +8,7 @@ typedef struct _STRIP_MONITORINFO {
   DWORD dwFlags;
 } STRIP_MONITORINFO;
 
-typedef struct CHEESEBURGER
+typedef struct MONITOR
 
 static char szWindowClass[] = "CppJumpscareWindow";
 
