@@ -8,3 +8,12 @@ static TCHAR szTitle[] = _T("window"); // We don't want to be informative on wha
 HINSTANCE hInst;
 
 LRESULT CALLBACK WndProc(HWND, UINT, WPARAM, LPARAM);
+
+int WINAPI WinMain(
+   _In_ HINSTANCE hInstance,
+   _In_opt_ HINSTANCE hPrevInstance,
+   _In_ LPSTR     lpCmdLine,
+   _In_ int       nCmdShow
+)
+{
+}
