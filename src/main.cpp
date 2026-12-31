@@ -16,4 +16,5 @@ int WINAPI WinMain(
    _In_ int       nCmdShow
 )
 {
+   SetProcessDpiAwarenessContext(DPI_AWARENESS_CONTEXT_SYSTEM_AWARE); // really important
 }
