@@ -1,6 +1,8 @@
 #include <Windows.h>
 #include <iostream>
 
+typedef struct _STRIP_MONITORINFO {
+} STRIP_MONITORINFO;
 
 static char szWindowClass[] = "CppJumpscareWindow";
 
