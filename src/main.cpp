@@ -1,7 +1,11 @@
 #include <Windows.h>
 #include <iostream>
 
+// This is just MONITORINFO but without cbSize
 typedef struct _STRIP_MONITORINFO {
+  RECT  rcMonitor;
+  RECT  rcWork;
+  DWORD dwFlags;
 } STRIP_MONITORINFO;
 
 static char szWindowClass[] = "CppJumpscareWindow";
